@@ -2,7 +2,7 @@
 
 [English](README.md) | **한국어**
 
-온라인 게임용 Windows 유틸리티 앱 **G-Tracker**를 Electron에서 Rust + [GPUI](https://www.gpui.rs/)로 다시 쓴 기록입니다. 화면과 기능은 그대로 두고, 전후를 같은 조건에서 측정했습니다.
+온라인 게임용 Windows 유틸리티 앱을 Electron에서 Rust + [GPUI](https://www.gpui.rs/)로 다시 쓴 기록입니다. 화면과 기능은 그대로 두고, 전후를 같은 조건에서 측정했습니다.
 
 ![G-Tracker: Electron 판, 이어서 GPUI 판](assets/demo.gif)
 

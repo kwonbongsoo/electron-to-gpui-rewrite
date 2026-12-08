@@ -2,7 +2,7 @@
 
 **English** | [한국어](README.ko.md)
 
-**G-Tracker**, a Windows companion app for an online game, rewritten from Electron to Rust + [GPUI](https://www.gpui.rs/) — same screens, same features, measured before and after.
+a Windows companion app for an online game, rewritten from Electron to Rust + [GPUI](https://www.gpui.rs/) — same screens, same features, measured before and after.
 
 ![G-Tracker: Electron version, then the GPUI version](assets/demo.gif)
 

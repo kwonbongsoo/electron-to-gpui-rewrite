@@ -1,0 +1,28 @@
+# Release binaries go under GitHub Releases, not into the repo
+*.exe
+*.msi
+*.zip
+*.7z
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output, in case source is added later
+target/
+node_modules/
+dist/
+out/
+
+# Editor and tool folders
+.claude/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

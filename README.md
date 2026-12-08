@@ -17,7 +17,7 @@
 | CPU while switching tabs | 25.3% | **3.1%** | 8× lighter |
 | CPU, idle | **0.78%** | 1.02% | v1 slightly lower |
 
-CPU is relative to one core (100% = one full core). Full numbers and method are below.
+CPU is relative to one core (100% = one full core). Numbers were measured on v2.0.0; the current release, v2.0.1, is a 45 MB installer that installs a single 42 MB exe. Full numbers and method are below.
 
 ## What the app does
 
@@ -156,8 +156,10 @@ GPUI has no profiler, so the port includes its own: a `frame-probe` build featur
 
 ## Download
 
-<!-- TODO: upload the exe under Releases and link it here -->
-Windows build: see [Releases](../../releases).
+Windows installers for both versions are under [Releases](../../releases):
+
+- **v2.0.1 (Rust · GPUI)** — 45 MB installer; installs one 42 MB exe
+- **v1.6.2 (Electron)** — 102 MB installer, kept as the comparison baseline
 
 Requires [Npcap](https://npcap.com/#download) for packet capture.
 
@@ -176,7 +178,14 @@ Longer versions of the sections above (in Korean):
 
 ## What's next
 
-<!-- TODO: replace with your real plans. For the Grok for Builders application, say concretely how you would use Grok Build / the Grok API on this project. -->
+The rewrite has reached feature parity. The next phase is to keep building on GPUI and make v2 clearly better than the original, not just equal to it:
+
+- **Lower the always-on CPU baseline.** Idle CPU is the one headline number where v1 still wins. The first candidates are the 1.5-second game-process poll and the frame-pacing thread.
+- **Apply caching and animation pacing to every screen.** The memoization layer currently covers the heaviest blocks. Each remaining screen goes through the same measure-first checklist: cache only what the frame-cost numbers justify.
+- **Measure on weaker hardware.** Everything so far was measured on a 16-core PC at 60 Hz. Low-core machines and high-refresh monitors are where the difference should matter most, and they are untested.
+- **Re-run the benchmark every release** and publish the results here, including the cases that get worse.
+
+I plan to do this work with Grok Build as the coding agent. GPUI has very little public example code, so progress depends on reading the framework's source and reasoning from measurements — a demanding test for an agent, and one I intend to write up.
 
 ## Author
 
